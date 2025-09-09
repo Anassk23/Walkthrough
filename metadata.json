@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Walkthrough Document Generator",
+  "description": "An agent that takes multiple documents as input, analyzes them, and creates a step-by-step walkthrough document based on a standard template.",
+  "requestFramePermissions": []
+}
